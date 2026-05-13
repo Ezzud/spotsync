@@ -1,0 +1,1 @@
+# This folder will store all searched youtube items, to prevent over-using Youtube API

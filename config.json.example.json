@@ -1,0 +1,27 @@
+{
+  "spotify": {
+    "clientId": "",
+    "clientSecret": "",
+    "refreshToken": "",
+    "redirectUri": "https://auth.ezzud.fr/callback",
+    "playlistId": ""
+  },
+  "youtube": {
+    "clientId": "",
+    "clientSecret": "",
+    "refreshToken": "",
+    "redirectUri": "https://auth.ezzud.fr/callback",
+    "playlistId": ""
+  },
+  "sync": {
+    "intervalMs": 600000
+  },
+  "webhook": {
+    "enabled": false,
+    "url": ""
+  },
+  "server": {
+    "enabled": true,
+    "port": 8787
+  }
+}

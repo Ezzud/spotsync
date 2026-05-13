@@ -1,0 +1,9 @@
+data/songCache/*.json
+data/songs.json
+node_modules/
+.pnpm-store/
+logs/
+pnpm-lock.yaml
+config.json
+cache.json
+songs.json

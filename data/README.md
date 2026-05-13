@@ -1,0 +1,1 @@
+# This folder will store your playlist cache to make regular syncs
