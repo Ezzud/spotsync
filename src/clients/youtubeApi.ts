@@ -66,7 +66,7 @@ export class YoutubeApi {
 			let data = null;
 			try {
 				data = await this.request<{
-					items: Array<{ id: string; snippet: { title: string; channelTitle: string }; contentDetails: { videoId: string } }>;
+					items: Array<{ id: string; snippet: { title: string; videoOwnerChannelTitle: string }; contentDetails: { videoId: string } }>;
 					nextPageToken?: string;
 				}>(url);
 			} catch (err) {
@@ -78,7 +78,7 @@ export class YoutubeApi {
 					playlistItemId: item.id,
 					videoId: item.contentDetails.videoId,
 					title: item.snippet.title,
-					channelTitle: item.snippet.channelTitle
+					channelTitle: item.snippet.videoOwnerChannelTitle
 				});
 			}
 
